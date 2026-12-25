@@ -1,140 +1,202 @@
-# StudentMart — Campus Marketplace
+<div align="center">
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-06b6d4?style=for-the-badge)](https://mou42073.github.io/StudentMart/)
+# 🛒 StudentMart
 
-A student-only campus marketplace for **Pundra University of Science and Technology**. Students can buy and sell used textbooks, scientific calculators, lab coats, drawing tools, and tech accessories. Every listing is reviewed by a moderator before it goes live, and buyers and sellers can chat directly to arrange safe campus meetups.
+### The student-only campus marketplace for Pundra University
 
-Everything runs in the browser with no backend. Data is stored in `localStorage`, so it persists between visits on the same device.
+*Buy and sell used books, calculators, and campus essentials, safely.*
 
-**Live demo:** https://mou42073.github.io/StudentMart/
+<br>
 
-> Click **Explore Demo Dashboard** on the home screen to jump in with pre-loaded listings, messages, and a moderation queue.
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Open_App-06b6d4?style=for-the-badge)](https://mou42073.github.io/StudentMart/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-222?style=for-the-badge&logo=github&logoColor=white)
 
----
-
-## Features
-
-- **Used book marketplace:** Find affordable semester textbooks, lab manuals, and reference guides from seniors across departments.
-- **Calculators and accessories:** Trade scientific calculators, Arduino kits, drafting boards, lab aprons, and laptop accessories.
-- **Post a listing:** Add a title, category, price (৳ BDT), condition, department/semester tag, meetup point, description, and a product photo.
-- **Image upload with presets:** Upload a PNG, JPG, or WEBP photo (processed locally in the browser) or choose a quick preset graphic: Book, Calculator, Lab Gear, or Accessory.
-- **Listing approval queue:** New listings go to a moderator console and only appear on the marketplace after approval.
-- **Buyer–seller messaging:** Message a seller directly to agree on prices and safe meetup points.
-- **My Listings:** Track approval status, mark items as sold, or remove listings.
-- **Saved favorites:** Bookmark items while browsing.
-- **Filter and sort:** Filter by category (Used Books, Calculators & Tech, Lab & Drafting Gear, Accessories) and condition (Like New, Good, Fair). Sort by newest, price low to high, or price high to low.
-- **Role switching:** Switch between **Student** and **Admin Moderator** views from the header.
-- **Moderator stats:** Active listings, pending approvals, total sold, and active message threads.
-- **Authentication screens:** Log in, Register (with department selection), and Forgot password (simulated).
+</div>
 
 ---
 
-## Tech Stack
+## 📑 Table of Contents
 
-| Layer | Technology |
-|-------|------------|
-| Markup | HTML5 |
-| Styling | CSS |
-| Logic | Vanilla JavaScript |
-| Storage | Browser `localStorage` |
-| Hosting | GitHub Pages |
-
-No build tools, frameworks, or package installs are required.
-
----
-
-## Getting Started
-
-### Run locally
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/mou42073/StudentMart.git
-   cd StudentMart
-   ```
-
-2. **Open the app**
-
-   Open `index.html` in your browser by double-clicking it.
-
-   Or serve it with a local server:
-   ```bash
-   # Python
-   python -m http.server 8000
-
-   # Node
-   npx serve
-   ```
-   Then visit `http://localhost:8000`.
-
-### Deploy your own copy with GitHub Pages
-
-1. Fork or push the project to your own GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/ (root)` folder, then click **Save**.
-5. After a minute or two, your site will be live at `https://YOUR-USERNAME.github.io/YOUR-REPO/`.
+- [About](#-about)
+- [Why StudentMart?](#-why-studentmart)
+- [Key Features](#-key-features)
+- [Quick Start](#-quick-start)
+- [User Roles](#-user-roles)
+- [How Listings Work](#-how-listings-work)
+- [Data and Privacy](#-data-and-privacy)
+- [Limitations](#-limitations)
+- [Roadmap](#-roadmap)
+- [Contributing](#-contributing)
 
 ---
 
-## How to Use
+## 📖 About
 
-### Student
-1. Click **Explore Demo Dashboard**, or register and log in with your university email.
-2. Browse the **Marketplace**, then filter or sort to find what you need.
-3. Click **Save Favorite** to bookmark an item, or **Message Seller** to start a chat.
-4. Open **Sell an Item** to post a listing. It will be sent for approval.
-5. Use **My Listings & Favorites** to track status, mark items as sold, or remove them.
+**StudentMart** is a front-end campus marketplace built for **Pundra University of Science and Technology**. Students can list and discover textbooks, scientific calculators, lab coats, drawing tools, and tech accessories, all inside one trusted, university-only space.
 
-### Admin Moderator
-1. Switch to **Admin Moderator** in the header.
-2. Open **Listing Approval** to review pending submissions.
-3. Approve listings so they appear on the marketplace.
+> 👉 **Try it now:** [mou42073.github.io/StudentMart](https://mou42073.github.io/StudentMart/)
+> Tap **Explore Demo Dashboard** to skip sign-up and see it with sample data.
 
 ---
 
-## Data Storage
+## 💡 Why StudentMart?
 
-All data is stored in your browser using `localStorage`, including listings, messages, favorites, and the moderation queue. To reset the app to its default demo data, clear this site's Local Storage in your browser's DevTools (**Application → Local Storage**) and reload the page.
+| Problem | StudentMart's answer |
+|---------|----------------------|
+| Textbooks are expensive every semester | Buy used books from seniors in your own department |
+| Random social media groups feel unsafe | Every listing is **approved by a moderator** before going live |
+| Hard to agree on price and place | Built-in **buyer–seller chat** with campus meetup points |
+| Listings get lost in group chats | Searchable, filterable, sortable marketplace |
 
 ---
 
-## Project Structure
+## ✨ Key Features
 
-```
-StudentMart/
-├── index.html    # Complete app: markup, styles, and JavaScript
-└── README.md
+### 🛍️ For Buyers
+- Browse approved listings across four categories: **Used Books**, **Calculators & Tech**, **Lab & Drafting Gear**, and **Accessories**
+- Filter by condition: *Like New*, *Good*, or *Fair*
+- Sort by **newest**, **price: low to high**, or **price: high to low**
+- ❤️ Save favorites to revisit later
+- 💬 Message sellers directly to negotiate and plan a meetup
+
+### 🏷️ For Sellers
+- Post items with title, price (৳ BDT), condition, department/semester tag, meetup point, and description
+- 📸 Upload a photo (PNG, JPG, WEBP) or pick a quick preset graphic
+- Track approval status in **My Listings**
+- Mark items as **sold** or remove them anytime
+
+### 🛡️ For Moderators
+- Review pending listings in the **Listing Approval** queue
+- Approve submissions so they appear on the marketplace
+- Dashboard stats: **Active Listings**, **Pending Approvals**, **Total Sold**, and **Active Threads**
+
+---
+
+## 🚀 Quick Start
+
+<details open>
+<summary><b>▶️ Option 1: Use the live site</b></summary>
+
+<br>
+
+Just open **https://mou42073.github.io/StudentMart/** in any modern browser.
+
+</details>
+
+<details>
+<summary><b>💻 Option 2: Run locally</b></summary>
+
+<br>
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/mou42073/StudentMart.git
+
+# 2. Move into the folder
+cd StudentMart
+
+# 3. Open index.html in your browser, or start a local server
+python -m http.server 8000
 ```
 
----
+Then visit `http://localhost:8000`.
 
-## Notes and Limitations
+</details>
 
-- This is a front-end demo. **Login is simulated** and no real passwords or emails are verified.
-- Data lives only in the current browser and is not shared between users or devices, so messages and listings made by one user will not appear for another.
-- Image uploads are converted and stored locally in the browser, so very large images may hit storage limits.
-- To make it production-ready, add a backend with a database, real authentication, and server-side image storage.
+<details>
+<summary><b>🌐 Option 3: Deploy your own copy</b></summary>
 
----
+<br>
 
-## Roadmap Ideas
+1. Fork this repository
+2. Go to **Settings → Pages**
+3. Set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`
+4. Click **Save**, and your site goes live in a minute or two
 
-- Real authentication using university email verification
-- Backend database and shared listings across users
-- Real-time chat notifications
-- Reviews and seller ratings
-- Report listing button for moderators
-- Search bar with keyword matching
+</details>
 
 ---
 
-## Author
+## 👥 User Roles
 
-Repository: [mou42073/StudentMart](https://github.com/mou42073/StudentMart)
+| Role | What they can do |
+|------|------------------|
+| 🎓 **Student** | Browse, favorite, message sellers, post listings, manage own listings |
+| 🛡️ **Admin Moderator** | Everything a student can do, plus approve pending listings |
+
+Switch roles any time from the header.
 
 ---
 
-## License
+## 🔄 How Listings Work
 
-This project is open source and available under the [MIT License](LICENSE).
+```
+ Student posts item
+        │
+        ▼
+ ⏳ Pending approval  ──►  🛡️ Moderator reviews
+                                   │
+                                   ▼
+                        ✅ Approved: visible on marketplace
+                                   │
+                                   ▼
+                  💬 Buyers message seller  ──►  🤝 Campus meetup
+                                   │
+                                   ▼
+                          ✔️ Seller marks as sold
+```
+
+---
+
+## 🔒 Data and Privacy
+
+- All data (listings, messages, favorites, and the approval queue) is stored in your browser's **`localStorage`**.
+- Nothing is sent to a server.
+- Uploaded images are processed locally.
+- To reset the demo, clear this site's Local Storage in DevTools (**Application → Local Storage**) and reload.
+
+---
+
+## ⚠️ Limitations
+
+This is a **front-end demo**, so please keep in mind:
+
+- 🔑 Login and password reset are **simulated**
+- 🖥️ Data is **per browser**, so it is not shared between users or devices
+- 🖼️ Very large images may hit browser storage limits
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Real authentication with university email verification
+- [ ] Backend database for shared, multi-user listings
+- [ ] Real-time chat notifications
+- [ ] Seller ratings and reviews
+- [ ] Keyword search bar
+- [ ] Report listing option
+
+---
+
+## 🤝 Contributing
+
+Ideas and improvements are welcome!
+
+1. Fork the project
+2. Create a branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m "Add your feature"`
+4. Push: `git push origin feature/your-feature`
+5. Open a Pull Request
+
+---
+
+<div align="center">
+
+**Built for the students of Pundra University of Science and Technology** 🎓
+
+⭐ If you like this project, give it a star!
+
+</div>
